@@ -126,7 +126,7 @@
     ],
     "automatic_handoff": {
       "schema_version": 1,
-      "updated_at": "2026-11-29T02:16:19.219482+00:00",
+      "updated_at": "2026-11-29T08:47:16.058449+00:00",
       "source_scan": "DURABLE_QUEUE_REGISTRY_CHECKPOINT_AND_ACCESSIBLE_FEEDBACK",
       "unfinished_detected": 26,
       "common_roots": [
@@ -1086,13 +1086,13 @@
       "evidence"
     ],
     "non_tool_common_closeout": {
-      "updated_at": "2026-11-29T02:16:19.216797+00:00",
+      "updated_at": "2026-11-29T08:47:16.055296+00:00",
       "counts": {
+        "UNFINISHED": 2,
         "LONG_TERM_HOLD": 5,
-        "PLATFORM_HOLD": 5,
-        "PARTIAL": 1,
         "COMPLETE": 70,
-        "UNFINISHED": 2
+        "PLATFORM_HOLD": 5,
+        "PARTIAL": 1
       },
       "cr_status": {
         "CR-1": "COMPLETE",
@@ -3868,7 +3868,7 @@
     },
     "visible_handoff": {
       "schema_version": 1,
-      "updated_at": "2026-11-29T02:16:19.207812+00:00",
+      "updated_at": "2026-11-29T08:47:16.044328+00:00",
       "UNFINISHED_SCANNED": 24,
       "ALREADY_PASS_EXCLUDED": 108,
       "ROOTS_MERGED": 0,
@@ -5231,16 +5231,21 @@
             "run_id": "46214992754",
             "observed_at": "2026-11-29T02:16:19.207812+00:00",
             "event": "schedule"
+          },
+          {
+            "run_id": "46244232588",
+            "observed_at": "2026-11-29T08:47:16.044328+00:00",
+            "event": "schedule"
           }
         ],
-        "run_count": 245,
-        "elapsed_hours": 1476.215,
+        "run_count": 246,
+        "elapsed_hours": 1482.73,
         "status": "PASS",
         "actual_24h": true
       },
       "MUTUAL_MONITORING": "TOOL016_CENTRAL_AND_CONTROL_TOWER",
       "AUTO_RECOVERY": "LEASE_EXPIRY_STALE_RECLAIM_AND_CHECKPOINT",
-      "LAST_HEARTBEAT": "2026-11-29T02:16:19.207812+00:00",
+      "LAST_HEARTBEAT": "2026-11-29T08:47:16.044328+00:00",
       "WATCHDOG": "SCHEDULED_15_MINUTES",
       "RECENT_EVENT": "VISIBLE_HANDOFF_REFRESHED",
       "USER_MANUAL_RELAY_REQUIRED": 0,
@@ -5370,7 +5375,7 @@
     "zero_touch_residual_circulation": {
       "schema_version": 1,
       "common_root": "WIC-COMMON-ZERO-TOUCH-FEEDBACK-CIRCULATION",
-      "updated_at": "2026-11-29T02:16:19.207812+00:00",
+      "updated_at": "2026-11-29T08:47:16.044328+00:00",
       "COMPLETE": [
         "T42-OFFICIAL-PUBLISHER-VALIDATION",
         "T42-OFFICIAL-DETAIL-PAGE-VALIDATION",
