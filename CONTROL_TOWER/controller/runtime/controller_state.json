@@ -1,7 +1,7 @@
 {
   "schema": "wic.top_controller.state.v1",
   "controller_id": "WIC_TOP_CONTROLLER",
-  "updated_at": "2026-12-04T15:01:16.386220+00:00",
+  "updated_at": "2026-12-04T22:35:19.365248+00:00",
   "source_matrix": "CONTROL_TOWER/ledger/evidence/WIC_FINAL_READY_MADE_STACK_75_CLOSURE_20261005.json",
   "source_matrix_sha256": "826EFE2F46CBFEDD75C77E1483C767391DEE1E59D2CEF97096D2B961BB530E39",
   "requirements_registered": 75,
@@ -921,11 +921,11 @@
   },
   "actual_24h_elapsed_validation": "HOLD_SCHEDULE_GAP",
   "independent_runtime": "GITHUB_ACTIONS_SCHEDULED_PASS",
-  "next_run_at": "2026-12-04T16:01:16.386227+00:00",
+  "next_run_at": "2026-12-04T23:35:19.365254+00:00",
   "handoff_traces": {
-    "REMOTE-47360111703": {
+    "REMOTE-47439452112": {
       "status": "ACCEPTED",
-      "trace_id": "REMOTE-47360111703",
+      "trace_id": "REMOTE-47439452112",
       "root_id": "CENTRAL_AUTONOMY_REPEAT_ASSURANCE",
       "ready_made_first": true,
       "selected_components": [
@@ -991,20 +991,20 @@
   },
   "runtime_progress_gate": {
     "seen_signatures": [
-      "93019c6f3ba9614222bd3e3d4ed64bb217a4d853728b062686760735e55d6bd2",
-      "e2d02a6f6087d40b0efbf95d6de2a24bb7b53312be747afb2c3556c1f8ea878f"
+      "9f872401a56ee37a6ea4713c32ab3044234ba98c1a444b86533afe597fa7ecd5",
+      "0b1fde5b4264d4b591c7bb14f42533331def20bd3afa26c5629dddcd5ba3f5c0"
     ],
     "stopped_roots": {},
     "last_checkpoint": {
-      "CENTRAL_AUTONOMY_REPEAT_ASSURANCE": "REMOTE-47360111703",
-      "CENTRAL_RUNTIME_CYCLE": "47360111703"
+      "CENTRAL_AUTONOMY_REPEAT_ASSURANCE": "REMOTE-47439452112",
+      "CENTRAL_RUNTIME_CYCLE": "47439452112"
     },
     "events": [
       {
         "root_id": "CENTRAL_AUTONOMY_REPEAT_ASSURANCE",
         "decision": "ALLOW",
         "reason": null,
-        "signature": "93019c6f3ba9614222bd3e3d4ed64bb217a4d853728b062686760735e55d6bd2",
+        "signature": "9f872401a56ee37a6ea4713c32ab3044234ba98c1a444b86533afe597fa7ecd5",
         "deltas": [
           0,
           0,
@@ -1018,7 +1018,7 @@
         "root_id": "CENTRAL_RUNTIME_CYCLE",
         "decision": "ALLOW",
         "reason": null,
-        "signature": "e2d02a6f6087d40b0efbf95d6de2a24bb7b53312be747afb2c3556c1f8ea878f",
+        "signature": "0b1fde5b4264d4b591c7bb14f42533331def20bd3afa26c5629dddcd5ba3f5c0",
         "deltas": [
           0,
           0,
@@ -1040,12 +1040,12 @@
   "runtime_continuity": {
     "status": "HOLD_SCHEDULE_GAP",
     "actual_24h_elapsed_validation": "HOLD_SCHEDULE_GAP",
-    "first_started_at": "2026-11-02T23:55:19+00:00",
-    "last_finished_at": "2026-12-04T06:03:35+00:00",
-    "elapsed_hours": 750.138,
-    "window_start": "2026-12-03T06:03:35+00:00",
-    "run_count": 2,
-    "success_count": 2,
+    "first_started_at": "2026-11-03T06:57:12+00:00",
+    "last_finished_at": "2026-12-04T15:01:03+00:00",
+    "elapsed_hours": 752.064,
+    "window_start": "2026-12-03T15:01:03+00:00",
+    "run_count": 3,
+    "success_count": 3,
     "failure_count": 0,
     "recovered_failures": [],
     "unrecovered_failures": [],
@@ -1059,6 +1059,14 @@
         "right_created_at": "2026-12-04T06:03:35Z",
         "gap_hours": 24.85,
         "cause_class": "SCHEDULE_TRIGGER_MISSING_OR_DELAYED_BEFORE_JOB_START"
+      },
+      {
+        "left_run_id": 47278391812,
+        "left_created_at": "2026-12-04T06:03:35Z",
+        "right_run_id": 47360111703,
+        "right_created_at": "2026-12-04T15:01:03Z",
+        "gap_hours": 8.958,
+        "cause_class": "SCHEDULE_TRIGGER_MISSING_OR_DELAYED_BEFORE_JOB_START"
       }
     ],
     "schedule_gap_detected": true,
@@ -1067,7 +1075,7 @@
   },
   "github_runtime": {
     "repository": "obk369369-spec/20-operational-manual-viewer",
-    "run_id": "47360111703",
+    "run_id": "47439452112",
     "run_attempt": "1",
     "processed": [],
     "held": [],
@@ -1081,7 +1089,7 @@
     },
     "handoff": {
       "status": "ACCEPTED",
-      "trace_id": "REMOTE-47360111703",
+      "trace_id": "REMOTE-47439452112",
       "root_id": "CENTRAL_AUTONOMY_REPEAT_ASSURANCE",
       "ready_made_first": true,
       "selected_components": [
@@ -1149,7 +1157,7 @@
       "root_id": "CENTRAL_RUNTIME_CYCLE",
       "decision": "ALLOW",
       "reason": null,
-      "signature": "e2d02a6f6087d40b0efbf95d6de2a24bb7b53312be747afb2c3556c1f8ea878f",
+      "signature": "0b1fde5b4264d4b591c7bb14f42533331def20bd3afa26c5629dddcd5ba3f5c0",
       "deltas": [
         0,
         0,
