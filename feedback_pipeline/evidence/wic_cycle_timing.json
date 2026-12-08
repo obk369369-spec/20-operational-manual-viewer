@@ -1,31 +1,31 @@
 {
-  "measured_at": "2026-12-08T11:52:05.970792+00:00",
-  "total_seconds": 0.013601,
+  "measured_at": "2026-12-08T19:27:25.465590+00:00",
+  "total_seconds": 0.010974,
   "stages": [
     {
       "stage": "TOOL016_COLLECTION_AND_DURABLE_READ",
-      "duration_seconds": 0.002501
+      "duration_seconds": 0.002095
     },
     {
       "stage": "RECONCILIATION_CLASSIFICATION_AND_REQUEUE",
-      "duration_seconds": 0.000285
+      "duration_seconds": 0.000241
     },
     {
       "stage": "TOOL044_ROUTING_AND_RUNNER_SELECTION",
-      "duration_seconds": 0.004511
+      "duration_seconds": 0.003636
     },
     {
       "stage": "WORK_BATCH_AND_NEXT_SELECTION",
-      "duration_seconds": 0.005242
+      "duration_seconds": 0.00419
     },
     {
       "stage": "RESULT_RETURN_AND_CENTRAL_PERSIST",
-      "duration_seconds": 0.001049
+      "duration_seconds": 0.000801
     }
   ],
   "measured_bottleneck": {
     "stage": "WORK_BATCH_AND_NEXT_SELECTION",
-    "duration_seconds": 0.005242
+    "duration_seconds": 0.00419
   },
   "scheduler_interval_minutes_before": 15,
   "scheduler_interval_minutes_after": 5,
