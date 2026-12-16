@@ -1,7 +1,7 @@
 {
   "schema": "wic.top_controller.state.v1",
   "controller_id": "WIC_TOP_CONTROLLER",
-  "updated_at": "2026-12-16T00:30:17.170150+00:00",
+  "updated_at": "2026-12-16T12:31:06.199005+00:00",
   "source_matrix": "CONTROL_TOWER/ledger/evidence/WIC_FINAL_READY_MADE_STACK_75_CLOSURE_20261005.json",
   "source_matrix_sha256": "826EFE2F46CBFEDD75C77E1483C767391DEE1E59D2CEF97096D2B961BB530E39",
   "requirements_registered": 75,
@@ -921,11 +921,11 @@
   },
   "actual_24h_elapsed_validation": "HOLD_SCHEDULE_GAP",
   "independent_runtime": "GITHUB_ACTIONS_SCHEDULED_PASS",
-  "next_run_at": "2026-12-16T01:30:17.170159+00:00",
+  "next_run_at": "2026-12-16T13:31:06.199015+00:00",
   "handoff_traces": {
-    "REMOTE-49683917575": {
+    "REMOTE-49797061362": {
       "status": "ACCEPTED",
-      "trace_id": "REMOTE-49683917575",
+      "trace_id": "REMOTE-49797061362",
       "root_id": "CENTRAL_AUTONOMY_REPEAT_ASSURANCE",
       "ready_made_first": true,
       "selected_components": [
@@ -991,20 +991,20 @@
   },
   "runtime_progress_gate": {
     "seen_signatures": [
-      "bdff3b1d6604dcd14d53379b4554c68bc9e4b3f57a0201b4a148624c5f6a4e93",
-      "f0e7a1db37a1483a2ad28574f55592af059dfc06b5b51369dfcb7796b444808c"
+      "98ba40403d1a4b3e88819c29bd129a341d4e2c118e3ba6d63b46ce298f2b3ed8",
+      "c3403babfe750eb598d34d983708c597a465d82d5cc7afe8b95db6d759e162c8"
     ],
     "stopped_roots": {},
     "last_checkpoint": {
-      "CENTRAL_AUTONOMY_REPEAT_ASSURANCE": "REMOTE-49683917575",
-      "CENTRAL_RUNTIME_CYCLE": "49683917575"
+      "CENTRAL_AUTONOMY_REPEAT_ASSURANCE": "REMOTE-49797061362",
+      "CENTRAL_RUNTIME_CYCLE": "49797061362"
     },
     "events": [
       {
         "root_id": "CENTRAL_AUTONOMY_REPEAT_ASSURANCE",
         "decision": "ALLOW",
         "reason": null,
-        "signature": "bdff3b1d6604dcd14d53379b4554c68bc9e4b3f57a0201b4a148624c5f6a4e93",
+        "signature": "98ba40403d1a4b3e88819c29bd129a341d4e2c118e3ba6d63b46ce298f2b3ed8",
         "deltas": [
           0,
           0,
@@ -1018,7 +1018,7 @@
         "root_id": "CENTRAL_RUNTIME_CYCLE",
         "decision": "ALLOW",
         "reason": null,
-        "signature": "f0e7a1db37a1483a2ad28574f55592af059dfc06b5b51369dfcb7796b444808c",
+        "signature": "c3403babfe750eb598d34d983708c597a465d82d5cc7afe8b95db6d759e162c8",
         "deltas": [
           0,
           0,
@@ -1040,10 +1040,10 @@
   "runtime_continuity": {
     "status": "HOLD_SCHEDULE_GAP",
     "actual_24h_elapsed_validation": "HOLD_SCHEDULE_GAP",
-    "first_started_at": "2026-11-08T20:33:52+00:00",
-    "last_finished_at": "2026-12-15T03:46:55+00:00",
-    "elapsed_hours": 871.217,
-    "window_start": "2026-12-14T03:46:55+00:00",
+    "first_started_at": "2026-11-09T00:58:52+00:00",
+    "last_finished_at": "2026-12-16T00:29:56+00:00",
+    "elapsed_hours": 887.518,
+    "window_start": "2026-12-15T00:29:56+00:00",
     "run_count": 3,
     "success_count": 3,
     "failure_count": 0,
@@ -1053,19 +1053,19 @@
     "max_allowed_gap_hours": 2.5,
     "gap_incidents": [
       {
-        "left_run_id": 49132306511,
-        "left_created_at": "2026-12-13T16:10:17Z",
-        "right_run_id": 49227560969,
-        "right_created_at": "2026-12-14T06:30:36Z",
-        "gap_hours": 14.339,
-        "cause_class": "SCHEDULE_TRIGGER_MISSING_OR_DELAYED_BEFORE_JOB_START"
-      },
-      {
         "left_run_id": 49227560969,
         "left_created_at": "2026-12-14T06:30:36Z",
         "right_run_id": 49457748034,
         "right_created_at": "2026-12-15T03:46:55Z",
         "gap_hours": 21.272,
+        "cause_class": "SCHEDULE_TRIGGER_MISSING_OR_DELAYED_BEFORE_JOB_START"
+      },
+      {
+        "left_run_id": 49457748034,
+        "left_created_at": "2026-12-15T03:46:55Z",
+        "right_run_id": 49683917575,
+        "right_created_at": "2026-12-16T00:29:56Z",
+        "gap_hours": 20.717,
         "cause_class": "SCHEDULE_TRIGGER_MISSING_OR_DELAYED_BEFORE_JOB_START"
       }
     ],
@@ -1075,7 +1075,7 @@
   },
   "github_runtime": {
     "repository": "obk369369-spec/20-operational-manual-viewer",
-    "run_id": "49683917575",
+    "run_id": "49797061362",
     "run_attempt": "1",
     "processed": [],
     "held": [],
@@ -1089,7 +1089,7 @@
     },
     "handoff": {
       "status": "ACCEPTED",
-      "trace_id": "REMOTE-49683917575",
+      "trace_id": "REMOTE-49797061362",
       "root_id": "CENTRAL_AUTONOMY_REPEAT_ASSURANCE",
       "ready_made_first": true,
       "selected_components": [
@@ -1157,7 +1157,7 @@
       "root_id": "CENTRAL_RUNTIME_CYCLE",
       "decision": "ALLOW",
       "reason": null,
-      "signature": "f0e7a1db37a1483a2ad28574f55592af059dfc06b5b51369dfcb7796b444808c",
+      "signature": "c3403babfe750eb598d34d983708c597a465d82d5cc7afe8b95db6d759e162c8",
       "deltas": [
         0,
         0,
