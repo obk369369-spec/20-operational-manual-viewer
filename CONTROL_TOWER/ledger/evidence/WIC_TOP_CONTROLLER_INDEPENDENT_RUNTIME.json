@@ -1,13 +1,13 @@
 {
   "schema": "wic.top_controller.independent_runtime.v2",
-  "created_at": "2026-12-16T21:49:20.253796+00:00",
+  "created_at": "2026-12-17T02:31:49.425797+00:00",
   "repository": "obk369369-spec/20-operational-manual-viewer",
-  "run_id": "49913361310",
+  "run_id": "49959980320",
   "run_attempt": "1",
   "work_start_token": {
-    "token_id": "25bc4ed049fbd30e863a00b0612bc656",
+    "token_id": "0edebed5ac473820a5b18a1f2824d9bd",
     "work_id": "WIC-RUNTIME-CYCLE",
-    "git_sha": "d9ce295086d39a539271bc189b14cab57bbe77af",
+    "git_sha": "27f9b4e5a90f77790e21df0a7f8a367c740fbd9d",
     "scope_verified": true
   },
   "runtime": "GITHUB_ACTIONS_HOSTED",
@@ -133,7 +133,7 @@
   "central_backlog_execution": [],
   "handoff": {
     "status": "ACCEPTED",
-    "trace_id": "REMOTE-49913361310",
+    "trace_id": "REMOTE-49959980320",
     "root_id": "CENTRAL_AUTONOMY_REPEAT_ASSURANCE",
     "ready_made_first": true,
     "selected_components": [
@@ -201,7 +201,7 @@
     "root_id": "CENTRAL_RUNTIME_CYCLE",
     "decision": "ALLOW",
     "reason": null,
-    "signature": "f312410684b5cf88eef0956b426f27f99d248523281429fabf6eea6ab4bec8ce",
+    "signature": "98f42bd56cb59fea24cd66ec21d1897eec913081621ef6bd18df6fe1dc799b68",
     "deltas": [
       0,
       0,
@@ -257,12 +257,12 @@
   "runtime_continuity": {
     "status": "HOLD_SCHEDULE_GAP",
     "actual_24h_elapsed_validation": "HOLD_SCHEDULE_GAP",
-    "first_started_at": "2026-11-09T08:05:28+00:00",
-    "last_finished_at": "2026-12-16T12:30:46+00:00",
-    "elapsed_hours": 892.422,
-    "window_start": "2026-12-15T12:30:46+00:00",
-    "run_count": 3,
-    "success_count": 3,
+    "first_started_at": "2026-11-09T18:54:43+00:00",
+    "last_finished_at": "2026-12-16T21:49:09+00:00",
+    "elapsed_hours": 890.907,
+    "window_start": "2026-12-15T21:49:09+00:00",
+    "run_count": 4,
+    "success_count": 4,
     "failure_count": 0,
     "recovered_failures": [],
     "unrecovered_failures": [],
@@ -283,6 +283,14 @@
         "right_run_id": 49797061362,
         "right_created_at": "2026-12-16T12:30:46Z",
         "gap_hours": 12.014,
+        "cause_class": "SCHEDULE_TRIGGER_MISSING_OR_DELAYED_BEFORE_JOB_START"
+      },
+      {
+        "left_run_id": 49797061362,
+        "left_created_at": "2026-12-16T12:30:46Z",
+        "right_run_id": 49913361310,
+        "right_created_at": "2026-12-16T21:49:09Z",
+        "gap_hours": 9.306,
         "cause_class": "SCHEDULE_TRIGGER_MISSING_OR_DELAYED_BEFORE_JOB_START"
       }
     ],
