@@ -1,0 +1,27 @@
+{
+  "work_id": "workflow:wic-hourly-free-status:hourly-status",
+  "task_id": "CENTRAL",
+  "run_id": "50157806048",
+  "independent_validator_id": "validate-persisted-status",
+  "actual_result_ref": "observer/runtime/hourly-status.json",
+  "actual_result_sha256": "eadc1ec19d6d937f6e29ef054e2dd16db7449a9b41287c9f9c7ed729ce22657a",
+  "applied_rule_version": "47c4e70282f2456f6d2cb71e149a5b063c2377ee6bfb1bef1dd8ead4ae06f6f6",
+  "original_refs": [
+    {
+      "path": "CONTROL_TOWER/ledger/evidence/WIC_COMMON_EXECUTION_BOUNDARY_CHECKPOINT_20261019.json",
+      "sha256": "94d9b8b83e0cf85162850b6c4adcc3f9bae1f6d0fec6f9a3306981a4186ea15a"
+    },
+    {
+      "path": "feedback_pipeline/tool044_atomic_demand_queue.json",
+      "sha256": "56a0e3dcfd49267d91f9c8d46a93f19fe4bf42ababf90acc97b88c6cf6d967fa"
+    },
+    {
+      "path": "feedback_pipeline/evidence/tool044_production_loop.json",
+      "sha256": "8c6a53588c4723ec2ac013b880b3fe14f3ba701c5188649d71ea58833fb6f4f6"
+    }
+  ],
+  "rule_compliance_verdict": "PASS",
+  "validation_result": "PASS",
+  "scope": "PASSIVE_STATUS_REPORT_ONLY",
+  "product_start_blocked": true
+}
