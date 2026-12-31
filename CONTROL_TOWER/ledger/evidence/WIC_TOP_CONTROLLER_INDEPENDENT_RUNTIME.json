@@ -1,13 +1,13 @@
 {
   "schema": "wic.top_controller.independent_runtime.v2",
-  "created_at": "2026-12-30T23:44:41.215147+00:00",
+  "created_at": "2026-12-31T06:45:57.494514+00:00",
   "repository": "obk369369-spec/20-operational-manual-viewer",
-  "run_id": "52864445769",
+  "run_id": "52918181630",
   "run_attempt": "1",
   "work_start_token": {
-    "token_id": "4f3069d910b9fc44c83e3baa248dffaa",
+    "token_id": "c1e7d3bd799055eeb9be5b8bc6f6220f",
     "work_id": "WIC-RUNTIME-CYCLE",
-    "git_sha": "b8da8c2b0b680005bee6792ab6030890398447ac",
+    "git_sha": "cde5775829f9c4e076d49585ebb1cbc76dd5d3e2",
     "scope_verified": true
   },
   "runtime": "GITHUB_ACTIONS_HOSTED",
@@ -133,7 +133,7 @@
   "central_backlog_execution": [],
   "handoff": {
     "status": "ACCEPTED",
-    "trace_id": "REMOTE-52864445769",
+    "trace_id": "REMOTE-52918181630",
     "root_id": "CENTRAL_AUTONOMY_REPEAT_ASSURANCE",
     "ready_made_first": true,
     "selected_components": [
@@ -201,7 +201,7 @@
     "root_id": "CENTRAL_RUNTIME_CYCLE",
     "decision": "ALLOW",
     "reason": null,
-    "signature": "90e01566aee0cda194885dcf5a732f0cdb7bfb72fa25803c4857654e81d21aab",
+    "signature": "88844963744e0bc010ce5469c0119d41119507b0486788422dd0d467838cfccf",
     "deltas": [
       0,
       0,
@@ -257,10 +257,10 @@
   "runtime_continuity": {
     "status": "HOLD_SCHEDULE_GAP",
     "actual_24h_elapsed_validation": "HOLD_SCHEDULE_GAP",
-    "first_started_at": "2026-11-24T23:30:44+00:00",
-    "last_finished_at": "2026-12-30T17:44:48+00:00",
-    "elapsed_hours": 858.234,
-    "window_start": "2026-12-29T17:44:48+00:00",
+    "first_started_at": "2026-11-25T08:48:07+00:00",
+    "last_finished_at": "2026-12-30T23:44:24+00:00",
+    "elapsed_hours": 854.938,
+    "window_start": "2026-12-29T23:44:24+00:00",
     "run_count": 5,
     "success_count": 5,
     "failure_count": 0,
@@ -269,14 +269,6 @@
     "max_gap_hours": 8.24,
     "max_allowed_gap_hours": 2.5,
     "gap_incidents": [
-      {
-        "left_run_id": 52523508296,
-        "left_created_at": "2026-12-29T12:45:41Z",
-        "right_run_id": 52611122769,
-        "right_created_at": "2026-12-29T20:50:48Z",
-        "gap_hours": 8.085,
-        "cause_class": "SCHEDULE_TRIGGER_MISSING_OR_DELAYED_BEFORE_JOB_START"
-      },
       {
         "left_run_id": 52611122769,
         "left_created_at": "2026-12-29T20:50:48Z",
@@ -299,6 +291,14 @@
         "right_run_id": 52805493013,
         "right_created_at": "2026-12-30T17:44:48Z",
         "gap_hours": 8.24,
+        "cause_class": "SCHEDULE_TRIGGER_MISSING_OR_DELAYED_BEFORE_JOB_START"
+      },
+      {
+        "left_run_id": 52805493013,
+        "left_created_at": "2026-12-30T17:44:48Z",
+        "right_run_id": 52864445769,
+        "right_created_at": "2026-12-30T23:44:24Z",
+        "gap_hours": 5.993,
         "cause_class": "SCHEDULE_TRIGGER_MISSING_OR_DELAYED_BEFORE_JOB_START"
       }
     ],
