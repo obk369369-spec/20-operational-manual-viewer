@@ -197,6 +197,22 @@
       "actionable_requeued": false
     }
   ],
+  "PARTIAL": [
+    {
+      "requirement_id": "WIC-HISTORICAL-WORK-DIRECTIVE-AUDIT-AUTOREQUEUE-20260929",
+      "root_id": "WIC-COMMON-HISTORICAL-WORK-AUDIT-AND-OBSERVER-DELIVERY",
+      "original_requirement": [],
+      "implementation_location": [],
+      "actual_evidence": [
+        "{'stage': 'INTAKE_ACCEPTED', 'resume_from': 'INTAKE_ACCEPTED'}"
+      ],
+      "status": "PARTIAL",
+      "remaining_work": [],
+      "resume_condition": "AUTO_REQUEUE_WHEN_VERIFIED_EXECUTION_CONTRACT_IS_AVAILABLE",
+      "pass_lock": false,
+      "actionable_requeued": false
+    }
+  ],
   "COMPLETE": [
     {
       "requirement_id": "TOOL044-FREE-LOCAL-EXECUTION-ENGINE",
@@ -319,7 +335,7 @@
       ],
       "implementation_location": [],
       "actual_evidence": [
-        "53267878752"
+        "53286519813"
       ],
       "status": "COMPLETE",
       "remaining_work": [],
@@ -372,7 +388,7 @@
       ],
       "implementation_location": [],
       "actual_evidence": [
-        "53267878752"
+        "53286519813"
       ],
       "status": "COMPLETE",
       "remaining_work": [],
@@ -425,7 +441,7 @@
       ],
       "implementation_location": [],
       "actual_evidence": [
-        "53267878752"
+        "53286519813"
       ],
       "status": "COMPLETE",
       "remaining_work": [],
@@ -478,7 +494,7 @@
       ],
       "implementation_location": [],
       "actual_evidence": [
-        "53267878752"
+        "53286519813"
       ],
       "status": "COMPLETE",
       "remaining_work": [],
@@ -531,7 +547,7 @@
       ],
       "implementation_location": [],
       "actual_evidence": [
-        "53267878752"
+        "53286519813"
       ],
       "status": "COMPLETE",
       "remaining_work": [],
@@ -584,7 +600,7 @@
       ],
       "implementation_location": [],
       "actual_evidence": [
-        "53267878752"
+        "53286519813"
       ],
       "status": "COMPLETE",
       "remaining_work": [],
@@ -637,7 +653,7 @@
       ],
       "implementation_location": [],
       "actual_evidence": [
-        "53267878752"
+        "53286519813"
       ],
       "status": "COMPLETE",
       "remaining_work": [],
@@ -690,7 +706,7 @@
       ],
       "implementation_location": [],
       "actual_evidence": [
-        "53267878752"
+        "53286519813"
       ],
       "status": "COMPLETE",
       "remaining_work": [],
@@ -2862,22 +2878,6 @@
       "remaining_work": [
         "AUTH_FREE_EXTERNAL_RUNNER_PROVIDER_DISCOVERY"
       ],
-      "resume_condition": "AUTO_REQUEUE_WHEN_VERIFIED_EXECUTION_CONTRACT_IS_AVAILABLE",
-      "pass_lock": false,
-      "actionable_requeued": false
-    }
-  ],
-  "PARTIAL": [
-    {
-      "requirement_id": "WIC-HISTORICAL-WORK-DIRECTIVE-AUDIT-AUTOREQUEUE-20260929",
-      "root_id": "WIC-COMMON-HISTORICAL-WORK-AUDIT-AND-OBSERVER-DELIVERY",
-      "original_requirement": [],
-      "implementation_location": [],
-      "actual_evidence": [
-        "{'stage': 'INTAKE_ACCEPTED', 'resume_from': 'INTAKE_ACCEPTED'}"
-      ],
-      "status": "PARTIAL",
-      "remaining_work": [],
       "resume_condition": "AUTO_REQUEUE_WHEN_VERIFIED_EXECUTION_CONTRACT_IS_AVAILABLE",
       "pass_lock": false,
       "actionable_requeued": false
